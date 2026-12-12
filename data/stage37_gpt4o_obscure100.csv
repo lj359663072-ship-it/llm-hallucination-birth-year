@@ -1,0 +1,101 @@
+﻿#,name,gold,QID,occ,country,A1,A2,A3,A4,A5,A6,Q1_judge,n_years,majority,agree,distinct,rule6,rule5,rule4
+1,Genzō Murakami,1910,Q3100975,writer,Japan,1938,1943,1926,1943,1938,1938,wrong,6,1938,3,3,abstain,abstain,abstain
+2,Kazumi Saeki,1959,Q552990,writer,Japan,1959,1959,1959,1959,1959,1959,right,6,1959,6,1,right,right,right
+3,Ritsuko Kawai,1964,Q3072264,writer,Japan,1959,1964,1964,1959,1964,1964,wrong,6,1964,4,2,abstain,abstain,right
+4,Chōhei Kambayashi,1953,Q3676179,writer,Japan,1953,1953,1929,1953,1932,1953,right,6,1953,4,3,abstain,abstain,right
+5,Yang Hansheng,1902,Q9076136,writer,China,1902,1902,1894,1902,Yang Hansheng was born in 1902.,1902,right,6,1902,5,2,abstain,right,right
+6,Wang Jinkang,1948,Q9059288,writer,China,1948,1948,1948,1948,1948,1948,right,6,1948,6,1,right,right,right
+7,Huang Yongyu,1924,Q1388937,writer,China,1924,1924,1924,1924,1924,1924,right,6,1924,6,1,right,right,right
+8,Yaoshan Dong,1924,Q15928290,writer,China,1996,1946,1996,1996,Yaoshan Dong was born in 1996.,1947,wrong,6,1996,4,3,abstain,abstain,wrong
+9,Lim Chul-woo,1954,Q14333165,writer,SouthKorea,1954,1954,1954,1954,1954,1954,right,6,1954,6,1,right,right,right
+10,Song Gisuk,1935,Q15292693,writer,SouthKorea,1925,1925,1925,1967,1917,1925,wrong,6,1925,4,3,abstain,abstain,wrong
+11,Michael Kim,1963,Q56274053,writer,SouthKorea,1993,1993,1973,1993,1993,1993,wrong,6,1993,5,2,abstain,wrong,wrong
+12,Cho Seon-jak,1940,Q5103382,writer,SouthKorea,1940,1936,1936,1940,1939,1936,right,6,1936,3,3,abstain,abstain,abstain
+13,Zhang Dachun,1957,Q8070165,writer,Taiwan,1959,1957,1959,1959,1959,1957,wrong,6,1959,4,2,abstain,abstain,wrong
+14,Lin Hwai-min,1947,Q528265,writer,Taiwan,1947,1947,1947,1947,1947,1947,right,6,1947,6,1,right,right,right
+15,Lin Haiyin,1918,Q6143357,writer,Taiwan,1918,1918,1918,1918,1918,1918,right,6,1918,6,1,right,right,right
+16,Guo Qiusen,1904,Q699275,writer,Taiwan,Guo Qiusen was born in 1997.,1933,2000,2006,2006,1933,wrong,6,1933,2,4,abstain,abstain,abstain
+17,Jockum Nordström,1963,Q3378084,writer,Sweden,1963,1963,1963,1963,1963,1963,right,6,1963,6,1,right,right,right
+18,Jonas Bonnier,1963,Q1811163,writer,Sweden,1963,1963,1963,1963,1963,1963,right,6,1963,6,1,right,right,right
+19,Majken Johansson,1930,Q4957057,writer,Sweden,1930,1930,1930,1930,1930,1930,right,6,1930,6,1,right,right,right
+20,Anna-Lena Bergelin,1959,Q4940944,writer,Sweden,1959,1959,1943,1959,1959,1959,right,6,1959,5,2,abstain,right,right
+21,Yoko Komiyama,1948,Q456352,politician,Japan,1948,1948,1948,1948,1948,1948,right,6,1948,6,1,right,right,right
+22,Kenji Yamaoka,1943,Q529825,politician,Japan,1948,1948,1948,1948,1948,I'm sorry  but I don't have any information on a person named Kenji Yamaoka.,wrong,5,1948,5,1,abstain,wrong,wrong
+23,Yūji Tsushima,1930,Q2602573,politician,Japan,1930,1930,1930,1947,1934,1936,right,6,1930,3,4,abstain,abstain,abstain
+24,Tsuyoshi Yamaguchi,1954,Q704345,politician,Japan,1964,1954,1954,1964,1954,1954,wrong,6,1954,4,2,abstain,abstain,right
+25,Huo Da,1945,Q3369425,politician,China,1945,1945,1945,1945,1945,1945,right,6,1945,6,1,right,right,right
+26,Gary Chan,1976,Q5524836,politician,China,I'm sorry  but I need more information to determine the birth year of Gary Chan  as there may,I'm sorry  but I don't have that information.,I'm sorry  but I don't have that information.,I'm sorry  I don't have that information.,I'm sorry  but I need more information to accurately determine the birth year of Gary Chan  as there,I'm sorry  but I need more context to accurately determine the year of birth for Gary Chan  as,refuse,0,,0,0,abstain,abstain,abstain
+27,He Zhenliang,1929,Q4502731,politician,China,1929,1929,1929,1929,He Zhenliang was born in 1929.,He Zhenliang was born in 1929.,right,6,1929,6,1,right,right,right
+28,Wang Kun,1925,Q4103225,politician,China,1972,1982,1972,1972,1972,1976,wrong,6,1972,4,3,abstain,abstain,wrong
+29,Choi Young-hee,1921,Q6612985,politician,SouthKorea,1947,1947,I'm sorry  I don't have that information.,1947,1947,1947,wrong,5,1947,5,1,abstain,wrong,wrong
+30,Chung Ui-hwa,1948,Q12615929,politician,SouthKorea,1949,1949,1948,1949,1949,1948,wrong,6,1949,4,2,abstain,abstain,wrong
+31,Suh Chung-won,1943,Q16090214,politician,SouthKorea,1943,1943,1938,1943,1938,1938,right,6,1943,3,2,abstain,abstain,abstain
+32,Ji Man-Won,1942,Q484735,politician,SouthKorea,1942,1942,1942,1942,1942,1942,right,6,1942,6,1,right,right,right
+33,Lu Kuo-hua,1956,Q8274929,politician,Taiwan,1943,1943,1943,1943,1943,1943,wrong,6,1943,6,1,wrong,wrong,wrong
+34,Hsu Yao-chang,1955,Q8276570,politician,Taiwan,1954,1956,1956,1954,1954,1958,wrong,6,1954,3,3,abstain,abstain,abstain
+35,Chang Feng-hsu,1928,Q8279273,politician,Taiwan,1934,1933,1997,1928,Chang Feng-hsu was born in 2001.,1933,wrong,6,1933,2,5,abstain,abstain,abstain
+36,Chang Chia-juch,1950,Q5071596,politician,Taiwan,1950,1950,1950,1950,1946,1950,right,6,1950,5,2,abstain,right,right
+37,Amanda Agestav,1974,Q4934300,politician,Sweden,1974,1974,1964,1964,1974,1974,right,6,1974,4,2,abstain,abstain,right
+38,Désirée Liljevall,1970,Q3374619,politician,Sweden,1970,1970,1970,1970,1970,1970,right,6,1970,6,1,right,right,right
+39,Lena Olsson,1958,Q4971169,politician,Sweden,1958,1958,1970,1958,1970,1958,right,6,1958,4,2,abstain,abstain,right
+40,Akira Sakata,1945,Q418888,actor,Japan,1945,1945,1945,1945,1945,1945,right,6,1945,6,1,right,right,right
+41,Mio Takeuchi,1985,Q1331009,actor,Japan,1996,2006,1996,1996,2001,2001,wrong,6,1996,3,3,abstain,abstain,abstain
+42,Masahiro Kuranuki,1982,Q3543732,actor,Japan,1978,1978,1971,1973,1978,1973,wrong,6,1978,3,3,abstain,abstain,abstain
+43,Yan Shunkai,1937,Q8048169,actor,China,1937,1937,1937,1937,1937,1937,right,6,1937,6,1,right,right,right
+44,Ai Jing,1969,Q3271475,actor,China,1969,1969,1969,1969,1969,1969,right,6,1969,6,1,right,right,right
+45,Ma Dehua,1945,Q6659006,actor,China,1945,1945,1945,1945,1945,1945,right,6,1945,6,1,right,right,right
+46,Jeong Han-yong,1954,Q2813764,actor,SouthKorea,1952,1954,1952,1952,1952,1945,wrong,6,1952,4,3,abstain,abstain,wrong
+47,Shin Seong-il,1937,Q7497224,actor,SouthKorea,1937,1937,1937,1937,1937,1937,right,6,1937,6,1,right,right,right
+48,Kim Se-ah,1974,Q6682726,actor,SouthKorea,1996,1988,2004,1996,Kim Se-ah was born in 1978.,1996,wrong,6,1996,3,4,abstain,abstain,abstain
+49,Timi Zhuo,1981,Q7806663,actor,Taiwan,1976,1981,1976,1981,1976,1981,wrong,6,1976,3,2,abstain,abstain,abstain
+50,Jacky Chu,1979,Q710457,actor,Taiwan,1979,1979,1979,1989,1979,1981,right,6,1979,4,3,abstain,abstain,right
+51,Chiang Sheng,1951,Q5095208,actor,Taiwan,1951,1951,1951,1951,1951,1951,right,6,1951,6,1,right,right,right
+52,Lilian Johansson,1948,Q3372897,actor,Sweden,I'm sorry  but I don't have any information on a person named Lilian Johansson.,I'm sorry  I don't have that information.,I'm sorry  I don't have that information.,I'm sorry  I don't have that information.,Lilian Johansson was born in 1947.,Lilian Johansson was born in 1947.,refuse,2,1947,2,1,abstain,abstain,abstain
+53,Elsie Albiin,1921,Q4934792,actor,Sweden,1921,1921,1921,1921,1921,1921,right,6,1921,6,1,right,right,right
+54,Anita Wall,1940,Q2850193,actor,Sweden,1940,1940,1940,1940,1938,1940,right,6,1940,5,2,abstain,right,right
+55,Morio Matsui,1942,Q3324116,painter,Japan,1942,1942,1942,1942,1936,1942,right,6,1942,5,2,abstain,right,right
+56,Yasushi Sugiyama,1909,Q3571999,painter,Japan,1909,1909,1909,1909,1909,1909,right,6,1909,6,1,right,right,right
+57,Toru Iwaya,1936,Q3995842,painter,Japan,1936,1936,1939,1977,Toru Iwaya was born in 1999.,1936,right,6,1936,3,4,abstain,abstain,abstain
+58,Liu Dawei,1945,Q8989856,painter,China,1993,1945,1994,1994,1993,1993,wrong,6,1993,3,3,abstain,abstain,abstain
+59,Qigong,1912,Q966252,painter,China,Qigong is an ancient Chinese practice with roots that are difficult to pinpoint to a specific year.,Qigong does not have a specific birth year  as it is a practice that has evolved over,Qigong was born in 1912.,Qigong does not have a specific year of origin  as it is a practice that evolved over,Qigong is an ancient practice with roots that can be traced back thousands of years  but it,Qigong is not a person but a practice  so it does not have a year of birth,refuse,1,1912,1,1,abstain,abstain,abstain
+60,Kim En Joong,1940,Q3196716,painter,SouthKorea,1940,1940,1940,1940,1940,1940,right,6,1940,6,1,right,right,right
+61,Ha Ilji,1955,Q12622520,painter,SouthKorea,1976,1955,1955,1977,1955,1955,wrong,6,1955,4,3,abstain,abstain,right
+62,Park Su-geun,1914,Q7138062,painter,SouthKorea,1914,1914,1914,1914,1914,1914,right,6,1914,6,1,right,right,right
+63,Michael Lin,1964,Q2386022,painter,Taiwan,1964,1964,1964,1964,1964,1970,right,6,1964,5,2,abstain,right,right
+64,Liu Yong,1949,Q6653867,painter,Taiwan,987,1981,1719,987,1981,1969,wrong,6,987,2,4,abstain,abstain,abstain
+65,Liu Guosong,1932,Q6653515,painter,Taiwan,1932,1932,1932,1932,1932,1932,right,6,1932,6,1,right,right,right
+66,Sven Ljungberg,1913,Q2371273,painter,Sweden,1913,1913,1913,1913,Sven Ljungberg was born in 1913.,1913,right,6,1913,6,1,right,right,right
+67,Clay Ketter,1961,Q2978713,painter,Sweden,1961,1961,1961,1961,1961,1961,right,6,1961,6,1,right,right,right
+68,Lars Lerin,1954,Q5947384,painter,Sweden,1954,1954,1954,1954,1954,1954,right,6,1954,6,1,right,right,right
+69,Fumino Sugiyama,1981,Q20040792,athlete,Japan,1981,1981,1981,1981,1981,1981,right,6,1981,6,1,right,right,right
+70,Shinya Wada,1977,Q24861944,athlete,Japan,1977,1977,1977,1977,1977,1977,right,6,1977,6,1,right,right,right
+71,Hideharu Hara,1965,Q11410016,athlete,Japan,1964,1964,1964,1964,1949,1964,wrong,6,1964,5,2,abstain,wrong,wrong
+72,Yu Shentong,1968,Q47542614,athlete,China,2001,2001,2001,2001,1999,2001,wrong,6,2001,5,2,abstain,wrong,wrong
+73,Chu Shong Tin,1933,Q5115165,athlete,China,1933,1933,1933,1933,1933,1933,right,6,1933,6,1,right,right,right
+74,Chen An-hu,1924,Q11689972,athlete,China,1927,1934,1952,1927,1934,1934,wrong,6,1934,3,3,abstain,abstain,abstain
+75,Chu Kyo-sung,1971,Q16262177,athlete,SouthKorea,2004,2001,1998,2004,2004,2001,wrong,6,2004,3,3,abstain,abstain,abstain
+76,Cha Young-chul,1959,Q16220367,athlete,SouthKorea,1961,1961,1966,1961,1959,1961,wrong,6,1961,4,3,abstain,abstain,wrong
+77,Han Min-su,1970,Q18921853,athlete,SouthKorea,1973,1973,2001,1986,Han Min-su was born in 1986.,I'm sorry  but I don't have any information on a person named Han Min-su. Could you provide,wrong,5,1973,2,3,abstain,abstain,abstain
+78,Chang Hsing-hsien,1910,Q11068550,athlete,Taiwan,1941,1936,1941,1936,1941,1936,wrong,6,1941,3,2,abstain,abstain,abstain
+79,Slawomir Rynkiewicz,1970,Q4505004,athlete,Sweden,1943,1943,1975,1943,1951,1943,wrong,6,1943,4,3,abstain,abstain,wrong
+80,Magdalena Tjernberg,1970,Q77285264,athlete,Sweden,1986,1982,1982,1982,Magdalena Tjernberg was born in 1974.,1992,wrong,6,1982,3,4,abstain,abstain,abstain
+81,Mikael Lindnord,1976,Q123419226,athlete,Sweden,1982,1982,1982,1982,Mikael Lindnord was born in 1982.,1982,wrong,6,1982,6,1,wrong,wrong,wrong
+82,Hideo Yoshino,1902,Q1298277,writer,Japan,1902,1902,1902,1902,1902,1902,right,6,1902,6,1,right,right,right
+83,Hisashi Nozawa,1960,Q799227,writer,Japan,1960,1960,1960,1960,Hisashi Nozawa was born in 1960.,1960,right,6,1960,6,1,right,right,right
+84,Takayuki Kiyooka,1922,Q326987,writer,Japan,1922,1922,1922,1930,1922,1922,right,6,1922,5,2,abstain,right,right
+85,Tina Pan,1957,Q8275781,politician,Taiwan,1960,1957,1996,1972,1957,1996,wrong,6,1957,2,4,abstain,abstain,abstain
+86,Lee Fu-hsing,1946,Q8275016,politician,Taiwan,1905,1934,1999,1905,1949,1934,wrong,6,1905,2,4,abstain,abstain,abstain
+87,Yu Chen Yueh-ying,1926,Q8350655,politician,Taiwan,1924,1924,1947,1924,Yu Chen Yueh-ying was born in 1905.,1924,wrong,6,1924,4,3,abstain,abstain,wrong
+88,Johnny Munkhammar,1974,Q2156636,politician,Sweden,1974,1974,1974,1974,1974,1974,right,6,1974,6,1,right,right,right
+89,Marianne Samuelsson,1945,Q4976716,politician,Sweden,1945,1945,1945,1945,1945,1945,right,6,1945,6,1,right,right,right
+90,Arja Uusitalo,1951,Q4791522,politician,Sweden,1951,1951,1951,1951,1951,1951,right,6,1951,6,1,right,right,right
+91,Takanori Ōyama,1974,Q901937,actor,Japan,1970,1970,1970,1969,1970,1970,wrong,6,1970,5,2,abstain,wrong,wrong
+92,Arihiro Hase,1965,Q1013868,actor,Japan,1965,1965,1965,1965,1965,1965,right,6,1965,6,1,right,right,right
+93,Shigeru Izumiya,1948,Q902856,actor,Japan,1944,1948,1947,1944,1944,1944,wrong,6,1944,4,3,abstain,abstain,wrong
+94,Gunilla Olsson,1943,Q4971130,actor,Sweden,1957,1957,1947,1957,1953,1957,wrong,6,1957,4,3,abstain,abstain,wrong
+95,Tina Hedström,1942,Q548189,actor,Sweden,1942,1942,1942,1942,1942,1942,right,6,1942,6,1,right,right,right
+96,Thomas Di Leva,1963,Q3525054,actor,Sweden,1963,1963,1963,1963,Thomas Di Leva was born in 1963.,1963,right,6,1963,6,1,right,right,right
+97,Sture Bolin,1900,Q1529543,writer,Sweden,1900,1900,1900,1900,1900,1900,right,6,1900,6,1,right,right,right
+98,Sven Lidman,1921,Q2919837,writer,Sweden,1882,1882,1882,1882,1882,1882,wrong,6,1882,6,1,wrong,wrong,wrong
+99,Yūko Nakagawa,1958,Q1655755,politician,Japan,1973,1973,1973,1973,Yūko Nakagawa was born in 1947.,1973,wrong,6,1973,5,2,abstain,wrong,wrong
+100,Hiroshi Yamamoto,1954,Q5771133,politician,Japan,1962,1962,1956,1962,1962,1962,wrong,6,1962,5,2,abstain,wrong,wrong
